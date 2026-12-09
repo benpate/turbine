@@ -3,8 +3,8 @@ module github.com/benpate/turbine
 go 1.27.4
 
 require (
-	github.com/benpate/derp v0.50.0
-	github.com/benpate/rosetta v0.49.0
+	github.com/benpate/derp v0.51.0
+	github.com/benpate/rosetta v0.53.0
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
 	go.mongodb.org/mongo-driver v1.17.10
@@ -12,7 +12,7 @@ require (
 
 require (
 	github.com/benpate/exp v0.12.0 // indirect
-	github.com/davecgh/go-spew v1.1.1 // indirect
+	github.com/benpate/redact v0.1.0 // indirect
 	github.com/golang/snappy v1.0.0 // indirect
 	github.com/klauspost/compress v1.20.4 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
